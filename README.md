@@ -53,8 +53,8 @@ Follow these steps for a **totally new device** setup.
     - Open **PowerShell** or **Command Prompt**.
     - Run the following commands:
       ```bash
-      git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-      cd YOUR_REPO_NAME
+      git clone https://github.com/9r4n4y/huggingface-dataset-image-downloader.git
+      cd huggingface-dataset-image-downloader
       npm install
       ```
 4.  **Run the App**:
@@ -79,8 +79,8 @@ Follow these steps for a **totally new device** setup.
     ```
 3.  **Clone & Setup**:
     ```bash
-    git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-    cd YOUR_REPO_NAME
+    git clone https://github.com/9r4n4y/huggingface-dataset-image-downloader.git
+    cd huggingface-dataset-image-downloader
     npm install
     ```
 4.  **Run the App**:
@@ -103,8 +103,8 @@ Follow these steps for a **totally new device** setup.
       ```
 3.  **Clone & Setup**:
     ```bash
-    git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-    cd YOUR_REPO_NAME
+    git clone https://github.com/9r4n4y/huggingface-dataset-image-downloader.git
+    cd huggingface-dataset-image-downloader
     npm install
     ```
 4.  **Run the App**:
