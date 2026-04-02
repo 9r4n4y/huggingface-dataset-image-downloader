@@ -1,0 +1,5 @@
+{
+  "name": "HF Image Dataset Explorer",
+  "description": "Explore and download images from Hugging Face datasets. Enter a dataset ID to view and save images locally.",
+  "requestFramePermissions": []
+}
