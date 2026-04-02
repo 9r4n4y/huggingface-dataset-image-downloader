@@ -243,6 +243,10 @@ export default function App() {
     
     const volumeSizeFixed = 100; // Smaller volumes for better memory
     const totalVolumes = Math.ceil(total / volumeSizeFixed);
+    
+    // Initialize progress with the offset from previous volumes
+    const initialOffset = (startVolume - 1) * volumeSizeFixed;
+    setDownloadProgress({ current: initialOffset, total: total });
 
     try {
       for (let v = startVolume - 1; v < totalVolumes; v++) {
@@ -254,9 +258,6 @@ export default function App() {
         const volumeZip = new JSZip();
         const folder = volumeZip.folder(`volume_${v + 1}`);
         const volumeEnd = Math.min((v + 1) * volumeSizeFixed, total);
-        const imagesInVolume = volumeEnd - (v * volumeSizeFixed);
-        
-        setDownloadProgress({ current: 0, total: imagesInVolume });
         
         // Process volume in batches
         const batchSize = 50; 
